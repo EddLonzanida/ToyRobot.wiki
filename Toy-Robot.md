@@ -36,7 +36,7 @@ however further valid movement commands must still be allowed.
 
   * Below is the console app in action:
 
-	![ConsoleAppInAction.png](SolutionArtifacts/Art/ConsoleAppInAction.png)
+	![ConsoleAppInAction.png](https://github.com/EddLonzanida/ToyRobot/raw/main/SolutionArtifacts/Art/ConsoleAppInAction.png)
 
 	:house: [TOC](#table-of-contents)
 
